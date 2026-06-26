@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI P.O. - Assistente de Projetos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>O seu P.O. de <span>Bolso</span></h1>
+            <p>Descreva a sua demanda bruta e deixe a IA quebrar em tarefas no ClickUp.</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <textarea id="demandInput" placeholder="Ex: Precisamos de um sistema de login com recuperação de senha por email..."></textarea>
+                <button id="submitBtn">
+                    <span class="btn-text">Quebrar em Tarefas</span>
+                    <span class="loader" style="display: none;"></span>
+                </button>
+            </div>
+
+            <div id="feedbackBox" class="feedback-box hidden">
+                <!-- Conteúdo gerado via JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
